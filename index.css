@@ -1,0 +1,24 @@
+.positive{
+z-index: 0;
+position: absolute;
+top: 50px;
+left: 200px;
+background-color: blueviolet;
+
+
+}
+.negative{
+z-index:-1;
+position: absolute;
+top: 5px;
+left: 100px;
+
+}  
+.text{
+z-index: 1;
+position: absolute;
+bottom: 400px;
+}
+
+
+
